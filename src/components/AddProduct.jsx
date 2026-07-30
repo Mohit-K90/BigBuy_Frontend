@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import axios from "axios";
+import axios from "../axios";
 
 const AddProduct = () => {
   const [product, setProduct] = useState({
@@ -34,7 +34,7 @@ const AddProduct = () => {
     );
 
     axios
-      .post("${import.meta.env.VITE_API_URL}/api/product", formData, {
+      .post("/product", formData, {
         headers: {
           "Content-Type": "multipart/form-data",
         },
